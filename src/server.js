@@ -19,7 +19,7 @@ app.use(helmet());
 app.use(
     cors(
         {
-            origin : ["http://localhost:5174", "http://localhost:3000"],
+            origin : ["http://localhost:5174", "http://localhost:3000", "https://studentdashboard-frontend.netlify.app"],
             methods : ["GET", "POST", "PUT", "PATCH", "DELETE"]
         }
     )
